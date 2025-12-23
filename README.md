@@ -338,10 +338,3 @@ Before considering this “production ready”, verify:
 
 **You’re ready to automate your Power BI → SharePoint exports.**  
 Start by wiring up the service principal and `config.json`, then run `python main.py` to confirm everything works. 🚀
-
-
-#   p o w e r B i 2 S h a r e P o i n t - A u t o m a t i o n  
- #   p o w e r B i 2 S h a r e P o i n t - A u t o m a t i o n  
- #   p o w e r B i 2 S h a r e P o i n t - A u t o m a t i o n  
- #   p o w e r B i 2 S h a r e P o i n t - A u t o m a t i o n  
- 
